@@ -69,5 +69,5 @@ git push origin main
 ## Autor
 Proyecto desarrollado aplicando conceptos de Big Data, Python y bases
 de datos NoSQL.
-Jaime Llanos Bardales
-Fecha: 07.12.2026
+Jhosmer Jhonatan Saucedo Centurion
+Fecha: 10.12.2026
